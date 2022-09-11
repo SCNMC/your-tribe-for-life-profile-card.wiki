@@ -1,6 +1,6 @@
 Welcome to the your-tribe-for-life-profile-card wiki!
 
-* [🔁 Development Life Cycle](https://github.com/SCNMC/proof-of-concept/wiki/DLC)
+* [🔁 Development Life Cycle](https://github.com/SCNMC/your-tribe-for-life-profile-card/wiki/DLC)
 * [📋 Code conventies](https://github.com/NBadeloe/connecting-people-realtime-web-app-fdnd/wiki/Code-conventies)
 * [🎨 Designs](https://github.com/SCNMC/proof-of-concept/wiki/Designs)
 * [🎨 Performance rapport](https://github.com/SCNMC/proof-of-concept/wiki/Performance-check)
