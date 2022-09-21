@@ -13,6 +13,7 @@ Om precies te weten welke data ik nodig heb is het van belang om een data model 
 
 ## ✏️ Ontwerpen
 
+Omdat het een bestaand ontwerp is heb ik de layout geschetst en hiervan een breakdown schets gemaakt. Ik heb hiervoor het data model gebruikt en hierbij de html erbij gezet die ik nodig hebt om het visitekaartje te maken.
 
 ### Data Model:
 
