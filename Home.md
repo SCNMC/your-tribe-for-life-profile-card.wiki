@@ -1,7 +1,7 @@
 Welcome to the your-tribe-for-life-profile-card wiki!
 
 * [🔁 Development Life Cycle](https://github.com/SCNMC/your-tribe-for-life-profile-card/wiki/DLC)
-* [🎨 Design Feedback](https://github.com/SCNMC/proof-of-concept/wiki/Designs)
+* [🎨 Design Feedback](https://github.com/SCNMC/your-tribe-for-life-profile-card/wiki/Design-feedback)
 
 
 🧍🏻Vind je weg door deze repo:
