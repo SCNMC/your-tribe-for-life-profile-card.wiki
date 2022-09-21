@@ -34,8 +34,6 @@ Data model v2:
 ## ⚒️ Bouwen
 
 
-I
-
 
 
  
