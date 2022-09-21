@@ -18,10 +18,12 @@ Omdat het een bestaand ontwerp is heb ik de layout geschetst en hiervan een brea
 ### Data Model:
 
 Data model v1: Ik ben gelijk begonnen met een data model. Ik merkte na een tijdje dat deze nog niet compleet was dus heb ik een 2e versie erna gemaakt.
-![](https://raw.githubusercontent.com/SCNMC/your-tribe-for-life-profile-card/main/docs/data_model_v1.jpg)
+<img width="800" alt="Schermafbeelding 2022-07-06 om 01 27 49" src="https://raw.githubusercontent.com/SCNMC/your-tribe-for-life-profile-card/main/docs/data_model_v1.jpg">
+
 
 Data model v2:
-![](https://raw.githubusercontent.com/SCNMC/your-tribe-for-life-profile-card/main/docs/data_model_2.jpg)
+
+<img width="800" alt="Schermafbeelding 2022-07-06 om 01 27 49" src="https://raw.githubusercontent.com/SCNMC/your-tribe-for-life-profile-card/main/docs/data_model_2.jpg">
 
 
 
