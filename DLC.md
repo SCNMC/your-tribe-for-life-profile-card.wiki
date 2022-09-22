@@ -11,19 +11,25 @@ Ik heb gekozen voor een pokemoncard een bekende bestaand ontwerp. Ik heb hiervoo
 Om precies te weten welke data ik nodig heb is het van belang om een data model te maken. Ik heb ervoor gekozen om een data model te maken omdat dit ook overzichtelijk werk en ik niet zonder na te denken maar data erin gooi met de kans dat er geen structuur in zit.
 
 
+
 ## ✏️ Ontwerpen
 
 Omdat het een bestaand ontwerp is heb ik de layout geschetst en hiervan een breakdown schets gemaakt. Ik heb hiervoor het data model gebruikt en hierbij de html erbij gezet die ik nodig hebt om het visitekaartje te maken.
 
+### Schets & breakdown schets:
+
+<img width="500" alt="Schermafbeelding 2022-09-22 om 23 28 40" src="https://user-images.githubusercontent.com/90189750/191854410-4d1d65c7-1827-42fc-a2b7-8a184eebe7c6.png">
+
 ### Data Model:
 
 Data model v1: Ik ben gelijk begonnen met een data model. Ik merkte na een tijdje dat deze nog niet compleet was dus heb ik een 2e versie erna gemaakt.
-<img width="800" alt="Schermafbeelding 2022-07-06 om 01 27 49" src="https://raw.githubusercontent.com/SCNMC/your-tribe-for-life-profile-card/main/docs/data_model_v1.jpg">
+
+<img width="500" alt="Schermafbeelding 2022-07-06 om 01 27 49" src="https://raw.githubusercontent.com/SCNMC/your-tribe-for-life-profile-card/main/docs/data_model_v1.jpg">
 
 
 Data model v2:
 
-<img width="800" alt="Schermafbeelding 2022-07-06 om 01 27 49" src="https://raw.githubusercontent.com/SCNMC/your-tribe-for-life-profile-card/main/docs/data_model_2.jpg">
+<img width="500" alt="Schermafbeelding 2022-07-06 om 01 27 49" src="https://raw.githubusercontent.com/SCNMC/your-tribe-for-life-profile-card/main/docs/data_model_2.jpg">
 
 
 
