@@ -33,6 +33,8 @@ Data model v2:
 
 ## ⚒️ Bouwen
 
+Ik heb eerst een prismic.io repo aangemaakt en die met data opgevuld aan de hand van het datamodel die ik gemaakt hebt. Ik ondervond niet veel problemen met het vullen van data doordat ik eerst een tutorial had gevolgd over hoe je een website maakt met sveltekit en prismic.io. Verder was het gewoon een kwestie van stylen met css.
+
 
 
 
