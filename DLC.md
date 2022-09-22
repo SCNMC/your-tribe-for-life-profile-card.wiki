@@ -35,6 +35,9 @@ Data model v2:
 
 Ik heb eerst een prismic.io repo aangemaakt en die met data opgevuld aan de hand van het datamodel die ik gemaakt hebt. Ik ondervond niet veel problemen met het vullen van data doordat ik eerst een tutorial had gevolgd over hoe je een website maakt met sveltekit en prismic.io. Verder was het gewoon een kwestie van stylen met css.
 
+Data ophalen heb ik gedaan doormiddel van dit voorbeeld:
+
+<img width="483" alt="Schermafbeelding 2022-09-22 om 23 03 46" src="https://user-images.githubusercontent.com/90189750/191850635-d80e8ef6-c1bf-46a7-9c0c-948e3a1a45d1.png">
 
 
 
@@ -42,7 +45,10 @@ Ik heb eerst een prismic.io repo aangemaakt en die met data opgevuld aan de hand
 
 ## 🖥️ Integreren 
 
+Om het visitekaartje live te zetten heb ik gebruik gemaakt van Vercel.
 
 
 
 ## ✅ Testen  
+
+Alles werkt naar behoren, is alleen beetje buggy op sommige browsers.
