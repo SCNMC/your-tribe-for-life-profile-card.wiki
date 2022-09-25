@@ -1,6 +1,6 @@
 ## 🔬 Analyseren 
 
-Omdat ik deze sprint met een nieuwe technologie ga werken heb ik de docs van svelte.kit en prismic.io doorgelezen. Daarna ben ik deze blog gaan volgen over hoe je een website maakte met svelte.kit en prismic.io. Ik heb hiervoor gekozen om bekend te worden met deze nieuwe taal en om dit vervolgens toe te passen bij het bouwen van mijn eigen visite kaart. 
+Omdat ik deze sprint met een nieuwe technologie ga werken heb ik de docs van svelte.kit en prismic.io doorgelezen. Daarna ben ik deze blog gaan volgen over hoe je een website maakte met svelte.kit en prismic.io [Tutorial](https://prismic.io/blog/svelte-sveltekit-tutorial). Ik heb hiervoor gekozen om bekend te worden met deze nieuwe taal en om dit vervolgens toe te passen bij het bouwen van mijn eigen visite kaart. Ook heb ik de documentatie van Sveltekit en Prismic.io doorgelezen om dit beter te kunnen begrijpen.
 
 Vervolgens ben ik gaan kijken wat ik nodig heb om een complete visite kaart te maken. ik kwam hierop uit:
 - Ontwerp 
@@ -40,6 +40,8 @@ Data model v2:
 ## ⚒️ Bouwen
 
 Ik heb eerst een prismic.io repo aangemaakt en die met data opgevuld aan de hand van het datamodel die ik gemaakt hebt. Ik ondervond niet veel problemen met het vullen van data doordat ik eerst een tutorial had gevolgd over hoe je een website maakt met sveltekit en prismic.io. Verder was het gewoon een kwestie van stylen met css.
+
+Ik heb de volgende 3 bestanden in een routes mapje gezet +layout.svelte +page.js en +page.svelte. In de +page.svelte heb ik de HTML en de css geschreven. In het .js bestand fetch ik de prismic api en de +layout.svelte gebruik ik voor de layout van de pagina. 
 
 Data ophalen heb ik gedaan doormiddel van dit voorbeeld:
 
